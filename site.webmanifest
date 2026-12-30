@@ -1,5 +1,5 @@
 {
-  "name": "MerryMi Vapers Desechables ",
+  "name": "MerryMi.es",
   "short_name": "MerryMi",
   "icons": [
     {
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#0a1aff",
+  "background_color": "#0a1aff",
   "display": "standalone"
 }
